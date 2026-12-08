@@ -45,6 +45,8 @@
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="schema:abstract">A small town becomes swept up in the fervor of attempted revolution.</meta>
 		<dc:description>
 			&lt;p&gt;Young Pyotr Stepanovitch returns to the small town of his father and attempts to start a revolution that will ultimately remake the very fabric of society and bring forth a new social and political order. In order to realize his plan, Pyotr recruits a few men into his group, who are believed to be one cell among many spread throughout the country.&lt;/p&gt;
